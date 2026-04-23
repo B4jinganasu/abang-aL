@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #111827;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #6B7280;
+  --color-accent: #F3F4F6;
+  --color-border: #E5E7EB;
+  --color-background: #F9FAFB;
+  --color-surface: #ffffff;
+  --color-on-surface: #111827;
+
+  --shadow-minimal: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  --shadow-card: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-surface font-sans;
+  }
+}
+
+.keypad-button {
+  @apply transition-all duration-200 hover:bg-accent active:scale-95 flex items-center justify-center rounded-full;
+}
